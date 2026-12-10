@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>tool-the-isle-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# nz3u-578e
