@@ -1,0 +1,8 @@
+# rngd-803396
+node_modules/
+obj/
+*.exe
+vendor/
+composer.lock
+Thumbs.db
+# swq6-dc78
