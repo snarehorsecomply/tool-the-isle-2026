@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolTheIsle2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "sk8c-9629"
+}
