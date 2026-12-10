@@ -1,0 +1,16 @@
+{
+  "build": "rngd-803396",
+  "stack": [
+    "javascript",
+    "go",
+    "csharp",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 574,
+  "rev": "77ym-3f68"
+}
