@@ -1,0 +1,10 @@
+{
+  "name": "tool-the-isle-2026",
+  "version": "0.5.12",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "rev": "uhvq-c6d0"
+}
